@@ -4,6 +4,10 @@
 
 **Scene-text extraction on TextOCR, with image-quality filtering, OpenCV preprocessing, and a head-to-head comparison of EasyOCR and Microsoft TrOCR.**
 
+<a href="https://youtu.be/Em239t2VNRY"><img src="https://img.youtube.com/vi/Em239t2VNRY/hqdefault.jpg" width="480" alt="Watch the presentation on YouTube"></a>
+
+**[🎥 Watch the presentation on YouTube](https://youtu.be/Em239t2VNRY)**
+
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Transformers-TrOCR-FFD21E)
